@@ -2,9 +2,6 @@
   "documents": [
     {
       "fields": {
-        "_cdn_sync_probe": {
-          "stringValue": "1797086674918977034"
-        },
         "avps": {
           "mapValue": {
             "fields": {
