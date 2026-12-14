@@ -2789,6 +2789,9 @@
                     "nuvpn": {
                       "stringValue": "ACTIVATE_NEW_201"
                     },
+                    "off_control": {
+                      "booleanValue": true
+                    },
                     "osd": {
                       "booleanValue": false
                     },
