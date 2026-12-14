@@ -2793,7 +2793,7 @@
                       "stringValue": "ACTIVATE_NEW_201"
                     },
                     "off_control": {
-                      "booleanValue": true
+                      "booleanValue": false
                     },
                     "osd": {
                       "booleanValue": false
