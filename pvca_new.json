@@ -1770,7 +1770,7 @@
                 "mapValue": {
                   "fields": {
                     "a": {
-                      "stringValue": "AT"
+                      "stringValue": "LI"
                     },
                     "ab": {
                       "booleanValue": true
