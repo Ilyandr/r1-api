@@ -2157,7 +2157,7 @@
                 "mapValue": {
                   "fields": {
                     "a": {
-                      "stringValue": "IS"
+                      "stringValue": "GL"
                     },
                     "ab": {
                       "booleanValue": true
