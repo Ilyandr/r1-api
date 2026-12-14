@@ -1716,7 +1716,7 @@
                 "mapValue": {
                   "fields": {
                     "a": {
-                      "stringValue": "DE"
+                      "stringValue": "CH"
                     },
                     "ab": {
                       "booleanValue": true
