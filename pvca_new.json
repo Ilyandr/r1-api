@@ -3036,7 +3036,7 @@
                       "nullValue": null
                     },
                     "litv": {
-                      "integerValue": "3"
+                      "doubleValue": 3
                     },
                     "litvplatf": {
                       "stringValue": "all"
