@@ -2775,7 +2775,7 @@
                       "nullValue": null
                     },
                     "litv": {
-                      "integerValue": "5"
+                      "doubleValue": 5
                     },
                     "litvplatf": {
                       "stringValue": "all"
