@@ -3054,7 +3054,7 @@
                       "stringValue": "ACTIVATE_NEW_200"
                     },
                     "off_control": {
-                      "booleanValue": true
+                      "booleanValue": false
                     },
                     "osd": {
                       "booleanValue": false
