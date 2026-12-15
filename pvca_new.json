@@ -3059,6 +3059,9 @@
                     "off_control": {
                       "booleanValue": false
                     },
+                    "off_control2": {
+                      "booleanValue": true
+                    },
                     "osd": {
                       "booleanValue": false
                     },
