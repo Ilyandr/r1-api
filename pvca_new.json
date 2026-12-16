@@ -833,6 +833,30 @@
                   }
                 }
               },
+              "C31": {
+                "mapValue": {
+                  "fields": {
+                    "Mieru": {
+                      "arrayValue": {
+                        "values": [
+                          {
+                            "stringValue": "F3bLeDY4cLAhbslQbSQPqrmMooZ1iv5ss7Fg/GsYnmmDCbfo87wNpliQ4yh8J4STYRw7arYF7DGsgn7zY7Vdl15d9+/2pNUBqdIoElmBqMEu3noSbMRN+5t9U3L87VpgR33nPEaEwS5pt9bSQOHNKIXdpHbk7QCWH5peq8gBebs="
+                          }
+                        ]
+                      }
+                    },
+                    "T": {
+                      "stringValue": "4y1z/XvAG7oa12ehVbrY/LvEE3lPWOiiaxsXLXVWHoCoI1MNEhtB0qQY8COWJNzpo0sWmvDgwlr1fD6ZnGlzMl1mNCQ/LSiwwKY3F0B2f/vB5JQ3KZKtkGUSScNZ0uVZLjrfkq4r8uUHDhYeMFaAxZKprh+zW4HEBgn+y13VF52CTgtuuWeCsI0EhwuxtDj5TrYJdpzA3xJZF5J2DL53Eukrzg5ULd4VGdtT6nBBMLX7rIQasnYXD+P4nW2cG5i8FSS0uSgbxnsu+Lnjo2CxBKwQo0ij3p+P0SQ2waPzTxy5r2bcxy3YJ8nmSnqt2K1d17d0YwfmeZ/Gqaj/4QiZPMia/kzWg7Ep3RPDTdR20R0ApUoyju/+rvcaGggxLlgp1G07tw+Vt83kvWXnRKO7Fclxw4z1q2Kod09lJrhH40+Xsu95/MCHMPkFdJbbf+BRFl88Eo3KljDEmnZ2IGfwsckxo/GvurjglRjZ+ku+XkE="
+                    },
+                    "Trojan + WS (TLS + ECH)": {
+                      "stringValue": "nOTuDN7+dQm8AtFcgkBz4Vhyy+j6QbObSiShMs+8EG+36MVcdwm9Mta6iluyCMBLr0bK7rtxyxtbr+bCiCqCDnOXDjUQA40pXKtjmxK4nYEJZx3t6mbulTbpY6lmwbntW1tVaA/fOokHBdEUkh6KuYET6gw4hfbKQpsiRoIVjxTY0+e216FqqpQXOxSYMMSAXvOkyLGpj5I6T6QTYEywdrMNqvVMtQCk/lON5C547XlZuv86hQXg+2+0mowTWnr8Zl887q1h/BRsJozexRuWM8h7W1t1uoK3N7v/Dz8zBLVK4FBCTgTDkFcgdjQJ0H5tuZ9PlB2rgOUt5omOf7MvH04KPGQVVR89HcxJSP1FhFres73pEQulMsadRlB3xE6vD1b+7hNpFA6UR3rYaHy/gR4pcoidt5FFOtVH00V1ZRVoS3Avds0jB1j266b30qqzYGqSX7XFG+xhzFSIXym5JdbYNWlCbixVIyCIH7vtLvc="
+                    },
+                    "j": {
+                      "stringValue": "nOTuDN7+dQm8AtFcgkBz4Vhyy+j6QbObSiShMs+8EG+36MVcdwm9Mta6iluyCMBLr0bK7rtxyxtbr+bCiCqCDnOXDjUQA40pXKtjmxK4nYEJZx3t6mbulTbpY6lmwbntW1tVaA/fOokHBdEUkh6KuYET6gw4hfbKQpsiRoIVjxTY0+e216FqqpQXOxSYMMSAXvOkyLGpj5I6T6QTYEywdrMNqvVMtQCk/lON5C547XlZuv86hQXg+2+0mowTWnr8Zl887q1h/BRsJozexRuWM8h7W1t1uoK3N7v/Dz8zBLVK4FBCTgTDkFcgdjQJ0H5tuZ9PlB2rgOUt5omOf7MvH04KPGQVVR89HcxJSP1FhFres73pEQulMsadRlB3xE6vD1b+7hNpFA6UR3rYaHy/gR4pcoidt5FFOtVH00V1ZRVoS3Avds0jB1j266b30qqzYGqSX7XFG+xhzFSIXym5JdbYNWlCbixVIyCIH7vtLvc="
+                    }
+                  }
+                }
+              },
               "C4": {
                 "mapValue": {
                   "fields": {
