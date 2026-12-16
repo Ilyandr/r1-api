@@ -2138,6 +2138,33 @@
                   }
                 }
               },
+              "32": {
+                "mapValue": {
+                  "fields": {
+                    "a": {
+                      "stringValue": "CH"
+                    },
+                    "ab": {
+                      "booleanValue": true
+                    },
+                    "abi": {
+                      "booleanValue": false
+                    },
+                    "b": {
+                      "stringValue": "C32"
+                    },
+                    "c": {
+                      "stringValue": "CF9hFjGje6P7G54nn2pSiPksWenR/PiBjqn2tCmjhDUyT9RH1euGRye9k5fzmqaA"
+                    },
+                    "p": {
+                      "booleanValue": false
+                    },
+                    "v": {
+                      "stringValue": "TWllcnUsVHJvamFuICsgV1MgKFRMUyArIEVDSCksIFZMRVNTICsgaHR0cHVwZ3JhZGUgKEVDSCk="
+                    }
+                  }
+                }
+              },
               "320": {
                 "mapValue": {
                   "fields": {
