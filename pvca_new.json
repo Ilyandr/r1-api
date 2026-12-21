@@ -3882,7 +3882,7 @@
                       "booleanValue": false
                     },
                     "off_control2": {
-                      "booleanValue": true
+                      "booleanValue": false
                     },
                     "osd": {
                       "booleanValue": false
