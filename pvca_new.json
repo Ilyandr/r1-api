@@ -3561,7 +3561,7 @@
                       "booleanValue": true
                     },
                     "enabled_ald_dlc5": {
-                      "booleanValue": false
+                      "booleanValue": true
                     },
                     "enabled_ald_kva": {
                       "booleanValue": true
