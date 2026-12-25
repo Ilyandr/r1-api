@@ -1661,6 +1661,9 @@
             }
           }
         },
+        "enabled_ald_dlc6": {
+          "booleanValue": false
+        },
         "locations": {
           "mapValue": {
             "fields": {
